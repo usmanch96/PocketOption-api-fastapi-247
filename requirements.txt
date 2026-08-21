@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+websockets
+playwright
+httpx
+beautifulsoup4
+selenium
+undetected-chromedriver

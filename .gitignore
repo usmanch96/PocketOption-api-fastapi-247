@@ -1,0 +1,33 @@
+# Environment & Credentials
+.env
+session.json
+browser_data/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+pocketoption.db
+
+# Python & Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# IDE & OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Commercial Proprietary Source Code (Excluded from Public Showcase)
+app.py
+worker.py
+database.py
+pypocketoption/
+
